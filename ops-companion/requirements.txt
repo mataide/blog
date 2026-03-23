@@ -1,0 +1,9 @@
+mlflow==3.10.1
+langsmith==0.7.22
+openai==1.68.0
+weave==0.52.31
+scikit-learn==1.6.1
+numpy==2.2.3
+rouge-score==0.1.2
+python-dotenv==1.1.0
+pytest==8.3.4
